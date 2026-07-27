@@ -1,0 +1,70 @@
+name: click_cart_flutter
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  accordion: ^2.6.0
+  awesome_snackbar_content: ^0.1.8
+  card_swiper: ^3.0.1
+  country_code_picker: ^3.4.1
+  cupertino_icons: ^1.0.9
+  fl_chart: ^1.2.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_rating_bar: ^4.0.1
+  # flutter_share: ^2.0.0
+  flutter_slidable: ^4.0.3
+  flutter_svg: ^2.3.0
+  pin_code_fields: ^9.4.0
+  slide_countdown: ^2.0.2
+  tab_container: ^3.5.3
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter_icons:
+  image_path: "assets/images/logo-icon.png"
+  android: true
+  ios: true
+
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/flags/
+    - assets/images/category/
+    - assets/images/product/
+    - assets/images/product/detail/
+    - assets/images/product/camera/
+    - assets/images/product/cam-accessories/
+    - assets/images/product/television/
+    - assets/images/banner/
+    - assets/images/sponsored/
+    - assets/images/background/
+    - assets/images/brand/
+    - assets/images/chat/
+
+  fonts:
+    - family: Jost
+      fonts:
+        - asset: assets/fonts/Jost-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Jost-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Jost-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Jost-Bold.ttf
+          weight: 700
